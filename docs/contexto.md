@@ -5,8 +5,8 @@
 - [x] **Paso 0:** Configuración del Entorno (venv, requirements, git).
 - [x] **Paso A:** Carga y Exploración Inicial.
 - [x] **Paso B:** Limpieza y Preprocesamiento (Conversión de Fecha).
-- [ ] **Paso C:** Visualización de Correlaciones.
-- [ ] **Paso D:** Modelado Estadístico Básico.
+- [x] **Paso C:** Visualización de Correlaciones.
+- [x] **Paso D:** Modelado Estadístico Básico.
 
 **Última Acción Exitosa:**
-- Conversión de la columna `Fecha` a tipo datetime con `pd.to_datetime(dayfirst=True)` y establecimiento de `Fecha` como índice del DataFrame (`df.set_index('Fecha', inplace=True)`), verificando `df.index` y `df.head(5)`.
+- Construcción y ajuste de un modelo OLS con `statsmodels` (`sm.OLS`) usando `IPC` como variable dependiente y `Tasa de política` y `Petróleo (US$ por barril)` como independientes, añadiendo intercepto con `sm.add_constant(X)`, e impresión del resumen del modelo (`results.summary()`).
