@@ -1,6 +1,6 @@
 
 
-# Proyecto Final: El Manifiesto del Desarrollador Moderno (v3.0 - La Versión Consolidada)
+# Proyecto Final: El Manifiesto del Desarrollador Moderno 
 ### Orquestando Python, Entornos Virtuales, Git y Asistentes de IA
 
 Este documento no es un tutorial. Es una **recalibración fundamental de tu rol como desarrollador**. Hemos aprendido a usar herramientas por separado; ahora aprenderemos a fusionarlas en un sistema de trabajo coherente, profesional y exponencialmente más productivo.
